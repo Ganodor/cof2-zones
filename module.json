@@ -8,8 +8,8 @@
     "verified": "14"
   },
   "url": "https://github.com/Ganodor/cof2-zones/",
-  "manifest": "https://github.com/Ganodor/cof2-zones/module.json",
-  "download": "https://github.com/Ganodor/cof2-zones/cof2-zones.zip",
+  "manifest": "https://github.com/Ganodor/cof2-zones/blob/main/module.json",
+  "download": "https://github.com/Ganodor/cof2-zones/blob/main/cof2-zones.zip",
   "authors": [
     {
       "name": "Ganodor"
