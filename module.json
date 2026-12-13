@@ -9,7 +9,7 @@
   },
   "url": "https://github.com/Ganodor/cof2-zones/",
   "manifest": "https://raw.githubusercontent.com/Ganodor/cof2-zones/refs/heads/main/module.json",
-  "download": "https://github.com/Ganodor/cof2-zones/blob/main/cof2-zones.zip",
+  "download": "https://raw.githubusercontent.com/Ganodor/cof2-zones/refs/heads/main/cof2-zones.zip",
   "authors": [
     {
       "name": "Ganodor"
