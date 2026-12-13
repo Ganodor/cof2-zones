@@ -1,0 +1,62 @@
+{
+  "id": "cof2-zones",
+  "title": "Cof2 - Zone",
+  "description": "Zones d'effet des capacités de Chroniques Oubliées Fantasy 2 : placement sur la carte, sélection automatique des cibles, zones persistantes, auras, murs et pièges.",
+  "version": "0.9.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "url": "https://github.com/Ganodor/cof2-zones/",
+  "manifest": "https://github.com/Ganodor/cof2-zones/module.json",
+  "download": "https://github.com/Ganodor/cof2-zones/cof2-zone.zip",
+  "authors": [
+    {
+      "name": "Ganodor"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "co2",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.4.0",
+          "verified": "2.5.3"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "cof2-base",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.4.0"
+        }
+      },
+      {
+        "id": "socketlib",
+        "type": "module"
+      },
+      {
+        "id": "lib-wrapper",
+        "type": "module"
+      }
+    ]
+  },
+  "documentTypes": {
+    "RegionBehavior": {
+      "zoneEffect": {}
+    }
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/cof2-zones.css"],
+  "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ],
+  "socket": true
+}
